@@ -1,0 +1,52 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.searchbar{
+    background-color: lightgray;
+    width: 600px;
+    height: 600px;
+    box-shadow: 10px 10px 10px rgb(0, 0, 0);
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
+img{
+    width: 300px;
+    display: block;
+    margin: auto;
+}
+
+#score{
+    text-align: center;
+}
+
+h1{
+    text-align: center;
+    padding: 10px;
+}
+
+button{
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #ff1c1c;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+
+#pokemonName {
+  width: 300px;
+  padding: 10px;
+  font-size: 16px;
+  display: block;
+  margin: auto;
+}
